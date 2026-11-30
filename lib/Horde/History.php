@@ -220,7 +220,7 @@ abstract class Horde_History
         if (!is_string($cmp)) {
             throw new InvalidArgumentException('The comparison operator needs to be a string!');
         }
-        if (!is_integer($ts)) {
+        if (!is_int($ts)) {
             throw new InvalidArgumentException('The timestamp needs to be an integer!');
         }
         return $this->_getByTimestamp($cmp, $ts, $filters, $parent);
@@ -248,7 +248,7 @@ abstract class Horde_History
      */
     public function getByModSeq($start, $end, $filters = [], $parent = null)
     {
-        if (!is_integer($start) || !is_integer($end)) {
+        if (!is_int($start) || !is_int($end)) {
             throw new InvalidArgumentException('The modseq values must be integers!');
         }
 
